@@ -1,0 +1,54 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: uiam-admin
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/uiam_db
+    username: postgres
+    password: 123456
+  data:
+    redis:
+      host: 127.0.0.1
+      port: 6380
+      password: admin123
+      database: 0
+
+uiam:
+  sso:
+    server-url: http://localhost:8080
+    secret-key: uiam-sso-secret
+    ticket-timeout: 300
+    auth-url: http://localhost:3000/login-sso
+    check-sign: true
+    allow-anon-client: false
+
+sa-token:
+  token-name: satoken
+  timeout: 86400
+  active-timeout: 1800
+  is-concurrent: true
+  is-share: false
+  is-log: true
+  cookie:
+    http-only: true
+
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  type-aliases-package: com.uiam.admin.entity
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      id-type: auto
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+logging:
+  level:
+    com.uiam: debug
+    cn.dev33.satoken: debug

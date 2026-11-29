@@ -1,0 +1,28 @@
+{
+  "name": "@uiam/sso-web",
+  "version": "1.0.0",
+  "description": "UIAM SSO 前端接入 SDK（可选方案二）：自动接管 401 → 跳转 SSO 登录页",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": ["sso", "uiam", "sa-token", "single-sign-on"],
+  "license": "MIT",
+  "peerDependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "axios": "^1.6.8",
+    "typescript": "^5.4.5"
+  }
+}

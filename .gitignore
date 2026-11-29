@@ -1,0 +1,45 @@
+# === Maven ===
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+*.class
+*.jar
+*.war
+_m2repo/
+
+# === Node ===
+node_modules/
+dist/
+*.log
+npm-debug.log*
+
+# === IDE ===
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# === UIAM Test Project ===
+SA-Abin-order/target/
+SA-Abin-order/.mvn/
+/frontend/node_modules/
+
+# === Env / Credentials ===
+*.local.yml
+application-local.yml
+.env
+.env.local
+
+# === Temp ===
+.agents/
+.turix/
+.codex/
+*.puml
+_db_schema/

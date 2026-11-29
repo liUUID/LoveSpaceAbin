@@ -1,0 +1,63 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: u-file-platform
+  datasource:
+    url: jdbc:postgresql://localhost:5432/file_db
+    username: postgres
+    password: 123456
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+  servlet:
+    multipart:
+      max-file-size: 1024MB
+      max-request-size: 1024MB
+
+# UIAM SSO 客户端配置（接入认证中心）
+uiam:
+  sso:
+    enabled: true
+    server-url: http://localhost:8080
+    client-id: file-platform
+    client-secret: uiam-sso-secret
+  permission:
+    remote-url: http://localhost:8080
+    cache-enabled: true
+    cache-ttl: 300
+
+sa-token:
+  token-name: satoken
+  timeout: 86400
+  is-log: true
+
+# 文件存储配置
+file:
+  storage:
+    # 存储类型：local / minio / aliyun
+    type: local
+    local:
+      base-path: D:/data/file-platform/
+    minio:
+      endpoint: http://localhost:9000
+      access-key: minioadmin
+      secret-key: minioadmin
+      bucket: file-platform
+    aliyun:
+      endpoint: https://oss-cn-hangzhou.aliyuncs.com
+      access-key-id: your-access-key-id
+      access-key-secret: your-access-key-secret
+      bucket: your-bucket
+  # 分片大小（字节），默认 5MB
+  chunk-size: 5242880
+
+logging:
+  level:
+    com.uiam: debug
