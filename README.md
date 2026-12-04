@@ -159,7 +159,7 @@ public class OrderController {
 | 文档 | 内容 |
 |------|------|
 | [docs/接入指南.md](docs/接入指南.md) | SSO 接入全流程（客户端注册、依赖、配置、权限、前端、FAQ） |
-| [docs/文件平台.md](docs/文件平台.md) | 文件上传平台（分片/续传/秒传/多存储）使用说明 |
+| [docs/文件平台.md] 此项目以独立为 轻云盘 · u-file-platform 需要的小伙伴可以看github主页获取源码
 | [docs/UIAM设计方案.pdf](docs/UIAM设计方案.pdf) | 系统设计方案 |
 | [uiam-starter/STARTER_GUIDE.md](uiam-starter/STARTER_GUIDE.md) | Starter 详细使用指南 |
 | [uiam-starter/FRONTEND_INTEGRATION.md](uiam-starter/FRONTEND_INTEGRATION.md) | 前端 401 跳转接入片段 |
